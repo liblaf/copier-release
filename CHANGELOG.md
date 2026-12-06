@@ -7,7 +7,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v0.3.30](https://github.com/liblaf/copier-release/releases/tag/v0.3.30) - 2026-11-27
+## [v0.3.31](https://github.com/liblaf/copier-release/releases/tag/v0.3.31) - 2026-12-05
+
+### ⚙️ Continuous Integrations
+
+- **(deps)** update softprops/action-gh-release digest to 88b7839 (#274) - [610171a](https://github.com/liblaf/copier-release/commit/610171a0f659e3ab4df209481dae54f9c69ebd7f) by [@renovate[bot]](https://github.com/apps/renovate)
+- **(deps)** update taiki-e/install-action digest to b5eb956 (#276) - [9c72a90](https://github.com/liblaf/copier-release/commit/9c72a90c9f53fb748ecc70a3a4d3a33880caa103) by [@renovate[bot]](https://github.com/apps/renovate)
+
+### ❤️ Contributors
+
+- [@renovate[bot]](https://github.com/apps/renovate)
+
+## [v0.3.30](https://github.com/liblaf/copier-release/releases/tag/v0.3.30) - 2026-11-29
 
 ### ⚙️ Continuous Integrations
 
@@ -18,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-release-please[bot]](https://github.com/apps/liblaf-release-please)
 - [@renovate[bot]](https://github.com/apps/renovate)
 
 ## [v0.3.29](https://github.com/liblaf/copier-release/releases/tag/v0.3.29) - 2026-11-22
