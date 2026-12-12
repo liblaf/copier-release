@@ -7,7 +7,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v0.3.31](https://github.com/liblaf/copier-release/releases/tag/v0.3.31) - 2026-12-05
+## [v0.3.32](https://github.com/liblaf/copier-release/releases/tag/v0.3.32) - 2026-12-12
+
+### ⚙️ Continuous Integrations
+
+- **(deps)** update taiki-e/install-action digest to b4a0145 (#277) - [a6e7b59](https://github.com/liblaf/copier-release/commit/a6e7b59a36e0b8f429e602f44f4700af77493e1a) by [@renovate[bot]](https://github.com/apps/renovate)
+- **(deps)** update liblaf/actions digest to 0a91196 (#278) - [f402781](https://github.com/liblaf/copier-release/commit/f402781d1189ea7105189580f6b8855a089099a5) by [@renovate[bot]](https://github.com/apps/renovate)
+- **(deps)** update taiki-e/install-action digest to ba5e746 (#280) - [54b16c2](https://github.com/liblaf/copier-release/commit/54b16c20fe858f9720e32e6c22ac8df494d0b9c6) by [@renovate[bot]](https://github.com/apps/renovate)
+- **(deps)** update taiki-e/install-action digest to 9f78f43 (#281) - [e4faddd](https://github.com/liblaf/copier-release/commit/e4fadddf19b6f221b3d1699ac7b803793d3acbf2) by [@renovate[bot]](https://github.com/apps/renovate)
+- **(deps)** update taiki-e/install-action digest to ddbdb3c (#282) - [73daef5](https://github.com/liblaf/copier-release/commit/73daef57c9e2f42f6ec816099f9bb2d2bb4890ea) by [@renovate[bot]](https://github.com/apps/renovate)
+- **(deps)** update taiki-e/install-action digest to b1bff72 (#283) - [629b893](https://github.com/liblaf/copier-release/commit/629b8930ee0a965cee21a361c83fb5a4202295f7) by [@renovate[bot]](https://github.com/apps/renovate)
+- **(deps)** update taiki-e/install-action digest to 6b1983e (#284) - [5973b75](https://github.com/liblaf/copier-release/commit/5973b75084123472fbb40cc8c01acf3779a67eb2) by [@renovate[bot]](https://github.com/apps/renovate)
+
+### ❤️ Contributors
+
+- [@renovate[bot]](https://github.com/apps/renovate)
+
+## [v0.3.31](https://github.com/liblaf/copier-release/releases/tag/v0.3.31) - 2026-12-06
 
 ### ⚙️ Continuous Integrations
 
@@ -16,6 +32,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-release-please[bot]](https://github.com/apps/liblaf-release-please)
 - [@renovate[bot]](https://github.com/apps/renovate)
 
 ## [v0.3.30](https://github.com/liblaf/copier-release/releases/tag/v0.3.30) - 2026-11-29
