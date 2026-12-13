@@ -5,7 +5,9 @@ _answers_file: .config/copier/.copier-answers.release.yaml
 _subdirectory: template
 
 _tasks:
-  - rm --force --recursive '.config/release-please/'
-  - rm --force '.github/workflows/release-create.yaml'
-  - rm --force '.github/workflows/release-draft.yaml'
-  - rm --force '.github/workflows/release-please.yaml'
+  - [
+      bash,
+      "{{ _copier_conf.src_path }}/tasks/cleanup.sh",
+      "{{ _copier_conf.answers_file }}"
+    ]
+  - gh actions-lock --accept-moved --no-narrow --relock
