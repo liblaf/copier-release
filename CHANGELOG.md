@@ -9,6 +9,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.33](https://github.com/liblaf/copier-release/releases/tag/v0.3.33) - 2026-12-14
+
+### 🐛 Bug Fixes
+
+- **(cleanup)** skip git submodules when removing generated files - [77c13ba](https://github.com/liblaf/copier-release/commit/77c13bac3bb9ce590a51c09df066d4a81a56f072) by [@liblaf](https://github.com/liblaf)
+
+### 👷 Continuous Integrations
+
+- disable verbose git-cliff logging in the release PR workflow - [5080593](https://github.com/liblaf/copier-release/commit/50805935d728bd3aee96bfcb20ce2355bca7df21) by [@liblaf](https://github.com/liblaf)
+
+### ❤️ Contributors
+
+- [@liblaf](https://github.com/liblaf)
+
 ## [v0.3.32](https://github.com/liblaf/copier-release/releases/tag/v0.3.32) - 2026-12-14
 
 ### 🎨 Styles
@@ -32,6 +46,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-release-please\[bot\]](https://github.com/apps/liblaf-release-please)
 - [@liblaf](https://github.com/liblaf)
 - [@renovate\[bot\]](https://github.com/apps/renovate)
 
