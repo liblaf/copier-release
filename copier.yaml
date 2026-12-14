@@ -5,9 +5,7 @@ _answers_file: .config/copier/.copier-answers.release.yaml
 _subdirectory: template
 
 _tasks:
-  - [
-      bash,
-      "{{ _copier_conf.src_path }}/tasks/cleanup.sh",
-      "{{ _copier_conf.answers_file }}"
-    ]
+  - - bash
+    - "{{ _copier_conf.src_path }}/tasks/cleanup.sh"
+    - "{{ _copier_conf.answers_file }}"
   - gh actions-lock --accept-moved --no-narrow --relock
