@@ -9,13 +9,13 @@ maxFileSize: 500KB
 useGitignore: true
 words:
   - bfadeab
-  - golangci
   - liblaf
   - orhun
+  - pipx
+  - pytest
   - relock
   - rumdl
   - rvben
-  - shfmt
   - stylua
   - taiki
   - zizmor
