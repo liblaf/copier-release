@@ -114,4 +114,4 @@ commit_parsers = [
 ]
 protect_breaking_commits = true
 filter_commits = true
-tag_pattern = "v[0-9].*"
+tag_pattern = "^v[0-9].*"
