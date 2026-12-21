@@ -9,7 +9,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v0.3.35](https://github.com/liblaf/copier-release/releases/tag/v0.3.35) - 2026-12-20
+## [v0.3.36](https://github.com/liblaf/copier-release/releases/tag/v0.3.36) - 2026-12-21
+
+### 🐛 Bug Fixes
+
+- prevent Prettier from reformatting generated Copier revisions - [992fc15](https://github.com/liblaf/copier-release/commit/992fc15ee382c15e577a992dd0fd500c4c437dad) by [@liblaf](https://github.com/liblaf)
+
+### ❤️ Contributors
+
+- [@liblaf](https://github.com/liblaf)
+
+## [v0.3.35](https://github.com/liblaf/copier-release/releases/tag/v0.3.35) - 2026-12-21
 
 ### 🐛 Bug Fixes
 
@@ -17,6 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-ci\[bot\]](https://github.com/apps/liblaf-ci)
 - [@liblaf](https://github.com/liblaf)
 - [@liblaf-copier\[bot\]](https://github.com/apps/liblaf-copier)
 
